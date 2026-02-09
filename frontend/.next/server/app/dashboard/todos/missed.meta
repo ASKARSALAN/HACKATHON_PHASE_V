@@ -1,0 +1,17 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/todos/layout,_N_T_/dashboard/todos/missed/layout,_N_T_/dashboard/todos/missed/page,_N_T_/dashboard/todos/missed"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/todos/missed/__PAGE__",
+    "/dashboard/todos/missed",
+    "/dashboard/todos",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}

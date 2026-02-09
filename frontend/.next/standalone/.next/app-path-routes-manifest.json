@@ -1,0 +1,18 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/api/auth/[...all]/route": "/api/auth/[...all]",
+  "/dashboard/chat/page": "/dashboard/chat",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/profile/page": "/dashboard/profile",
+  "/dashboard/settings/page": "/dashboard/settings",
+  "/dashboard/todos/completed/page": "/dashboard/todos/completed",
+  "/dashboard/todos/missed/page": "/dashboard/todos/missed",
+  "/dashboard/todos/new/page": "/dashboard/todos/new",
+  "/dashboard/todos/page": "/dashboard/todos",
+  "/dashboard/todos/pending/page": "/dashboard/todos/pending",
+  "/login/page": "/login",
+  "/page": "/",
+  "/signup/page": "/signup"
+}
